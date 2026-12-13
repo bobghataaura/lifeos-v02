@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#F7F6F2">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="LifeOS Demo V02.1. One life. One intelligence.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="LifeOS">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+  <title>LifeOS — One life. One intelligence.</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="shell">
+    <header class="rail">
+      <button class="brand" data-view="today" aria-label="LifeOS Today"><span class="brand-mark" data-icon="logo"></span><span>Life<span class="brand-os">OS</span><small>PERSONAL OPERATING SYSTEM</small></span></button>
+      <nav class="rail-nav" aria-label="Main navigation"></nav>
+      <div class="rail-bottom">
+        <button class="install" data-action="install"><span data-icon="phone"></span><span>Install LifeOS<small>Add to your Home Screen</small></span></button>
+        <div class="profile"><span class="avatar">AM</span><span>Alex Morgan<small>Demo workspace</small></span></div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="Mobile navigation"></nav>
+  </div>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
